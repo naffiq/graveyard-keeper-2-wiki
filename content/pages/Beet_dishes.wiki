@@ -1,0 +1,16 @@
+{{Tech infobox
+| tree = Cooking
+}}
+
+'''Beet dishes''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+It is automatically unlocked upon obtain a {{Item|Beet}} from a [[Garden Bed]].
+
+== Unlocks ==
+{|
+|{{Item|Grated beets}}
+|{{Item|Beet slices}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

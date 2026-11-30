@@ -1,0 +1,16 @@
+{{Tech infobox
+| tree = Cooking
+}}
+
+'''Pumpkin dishes''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+It is automatically unlocked upon obtain a {{Item|Pumpkin}} from a [[Garden Bed]].
+
+== Unlocks ==
+{|
+|{{Item|Pumpkin soup}}
+|{{Item|Baked pumpkin}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

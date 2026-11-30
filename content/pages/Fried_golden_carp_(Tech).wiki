@@ -1,0 +1,13 @@
+{{Tech infobox
+| tree = Cooking
+}}
+
+'''Fried golden carp''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+== Unlocks ==
+{|
+|{{Item|Fried golden carp}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

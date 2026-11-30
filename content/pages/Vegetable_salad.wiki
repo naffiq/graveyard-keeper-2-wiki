@@ -60,4 +60,4 @@
 }}
 
 == Navigation ==
-{{Food navbox}}
+{{Cooking navbox}}

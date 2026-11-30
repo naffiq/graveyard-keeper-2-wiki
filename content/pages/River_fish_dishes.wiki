@@ -1,0 +1,14 @@
+{{Tech infobox
+| tree = Cooking
+}}
+'''River fish dishes''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+== Unlocks ==
+{|
+|{{Item|River fish fillet}}
+|{{Item|Fish nuggets}}
+|{{Item|Baked fish}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

@@ -1,0 +1,13 @@
+{{Tech infobox
+| tree = Cooking
+}}
+'''Mysterious fish dishes''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+== Unlocks ==
+{|
+|{{Item|Mysterious fish fillet}}
+|{{Item|Fisherman's pie}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

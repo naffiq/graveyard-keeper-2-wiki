@@ -1,0 +1,29 @@
+{{Item infobox
+| type = Food
+| crafting = Kitchen Oven II
+| crafted = {{Item|Brown Mushroom|4}}<br/>{{Item|Jug of Milk|1}}<br/>{{Item|Fuel|20}}
+| technology = Soldier's food
+| energy = 25
+}}
+
+'''Soldier's stew''' is a [[food]]. Provides {{Item|Energy|25}}, {{Status|Smithing spirit II}} (Temporary have +2 {{Mastery|Red}}for 7:30 minutes.)
+
+== Obtaining ==
+{{Recipe
+| blueprint = Kitchen Oven II
+| result = Soldier's stew
+| resultQ = 2
+| item1 = Brown Mushroom
+| item1Q = 4
+| item2 = Jug of Milk
+| item2Q = 1
+| item3 = Fuel
+| item3Q = 20
+| mastery = Green
+| masteryQ = 8
+| tech = Elder's meal (Tech)
+| tree = Cooking
+}}
+
+== Navigation ==
+{{Cooking navbox}}

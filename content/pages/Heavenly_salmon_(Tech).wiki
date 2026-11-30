@@ -1,0 +1,13 @@
+{{Tech infobox
+| tree = Cooking
+}}
+
+'''Heavenly salmon''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+== Unlocks ==
+{|
+|{{Item|Heavenly salmon}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

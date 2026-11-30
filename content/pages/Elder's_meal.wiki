@@ -1,0 +1,32 @@
+{{Item infobox
+| type = Food
+| crafting = Kitchen Oven II
+| crafted = {{Item|Elder Catfish|1}}<br/>{{Item|Egg|1}}<br/>{{Item|Fuel|25}}
+| technology = Elder's meal (Tech)
+| energy = 30
+| RP = 30
+| GP = 30
+| BP = 30
+}}
+
+'''Elder's meal''' is a [[food]]. Provides {{Tech|Red|30}} {{Tech|Green|30}} {{Tech|Blue|30}}
+
+== Obtaining ==
+{{Recipe
+| blueprint = Kitchen Oven II
+| result = Elder's meal
+| resultQ = 1
+| item1 = Elder Catfish
+| item1Q = 1
+| item2 = Chicken Egg
+| item2Q = 1
+| item3 = Fuel
+| item3Q = 25
+| mastery = Green
+| masteryQ = 8
+| tech = Elder's meal (Tech)
+| tree = Cooking
+}}
+
+== Navigation ==
+{{Cooking navbox}}

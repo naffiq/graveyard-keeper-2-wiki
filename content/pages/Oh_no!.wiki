@@ -1,0 +1,16 @@
+{{Tech infobox
+| tree = Cooking
+}}
+
+'''Oh no!''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+It is automatically unlocked upon eating {{Item|Flesh}}
+
+== Unlocks ==
+{|
+|{{Item|Baked meat}}
+|{{Item|Sandwich}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

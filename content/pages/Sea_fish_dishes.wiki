@@ -1,0 +1,14 @@
+{{Tech infobox
+| tree = Cooking
+}}
+'''Sea fish dishes''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+== Unlocks ==
+{|
+|{{Item|Sea fish fillet}}
+|{{Item|Fish soup}}
+|{{Item|Baked salmon}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

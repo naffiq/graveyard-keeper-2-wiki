@@ -1,0 +1,30 @@
+{{Item infobox
+| type = Food
+| crafting = Kitchen Oven II
+| crafted = {{Item|Mythic Carp|1}}<br/>{{Item|Flour|1}}<br/>{{Item|Fuel|25}}
+| technology = Fried golden carp (Tech)
+| energy = 30
+| GP = 50
+}}
+
+'''Fried golden carp''' is a [[food]]. Provides {{Tech|Green|50}}
+
+== Obtaining ==
+{{Recipe
+| blueprint = Kitchen Oven II
+| result = Fried golden carp
+| resultQ = 1
+| item1 = Mythic Carp
+| item1Q = 1
+| item2 = Flour
+| item2Q = 1
+| item3 = Fuel
+| item3Q = 25
+| mastery = Green
+| masteryQ = 8
+| tech = Fried golden carp (Tech)
+| tree = Cooking
+}}
+
+== Navigation ==
+{{Cooking navbox}}

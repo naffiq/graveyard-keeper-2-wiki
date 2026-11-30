@@ -1,0 +1,16 @@
+{{Tech infobox
+| tree = Cooking
+}}
+
+'''Carrot dishes''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+It is automatically unlocked upon obtain a {{Item|Carrot}} from a [[Garden Bed]].
+
+== Unlocks ==
+{|
+|{{Item|Carrot cutlet}}
+|{{Item|Carrot soup}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

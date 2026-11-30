@@ -1,0 +1,28 @@
+{{Item infobox
+| type = Food
+| crafting = Kitchen Table II
+| crafted = {{Item|Cacao|4}}<br/>{{{Item|Fuel|10}}
+| technology = Chocolate (tech)
+| energy = 50
+| insanity = -20
+}}
+
+'''Chocolate''' is a [[food]] that increases {{Item|Insanity|-20}} {{Item|Energy|50}}
+
+== Obtaining ==
+{{Recipe
+| blueprint = Kitchen Table II
+| result = Chocolate
+| resultQ = 5
+| item1 = Cacao
+| item1Q = 4
+| item2 = Fuel
+| item2Q = 10
+| mastery = Green
+| masteryQ = 10
+| tech = Chocolate (Tech)
+| tree = Cooking
+}}
+
+== Navigation ==
+{{Cooking navbox}}

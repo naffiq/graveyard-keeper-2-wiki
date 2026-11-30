@@ -1,0 +1,13 @@
+{{Tech infobox
+| tree = Cooking
+}}
+
+'''Elder's meal''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+== Unlocks ==
+{|
+|{{Item|Elder's meal}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

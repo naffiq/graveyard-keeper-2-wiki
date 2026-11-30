@@ -1,0 +1,13 @@
+{{Tech infobox
+| tree = Cooking
+}}
+
+'''Kraken steak''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+== Unlocks ==
+{|
+|{{Item|Kraken steak}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

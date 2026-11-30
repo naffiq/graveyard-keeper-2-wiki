@@ -1,0 +1,15 @@
+{{Tech infobox
+| tree = Cooking
+}}
+'''Onion dishes''' is a [[Technologies|technology]] in the [[Cooking]] Tech Tree.
+
+It is automatically unlocked upon obtain a {{Item|Onion}} from a [[Garden Bed]].
+
+== Unlocks ==
+{|
+|{{Item|Onion rings}}
+|{{Item|Toast with onions}}
+|}
+
+== Navigation ==
+{{Cooking navbox}}

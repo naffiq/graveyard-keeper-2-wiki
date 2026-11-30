@@ -1,0 +1,30 @@
+{{Item infobox
+| type = Food
+| crafting = Brewing Stand
+| crafted = {{Item|Red Mushroom|3}}<br/>{{Item|Water|5}}<br/>{{Item|Fuel|10}}
+| technology = Soldier's food
+| energy = 5
+| insanity = 20
+}}
+
+'''Soldier's ale''' is a [[food]] that increases {{Item|Insanity|20}} {{Item|Energy|5}}
+
+== Obtaining ==
+{{Recipe
+| blueprint = Brewing Stand
+| result = Soldier's ale
+| resultQ = 5
+| item1 = Red Mushroom
+| item1Q = 3
+| item2 = Water
+| item2Q = 5
+| item3 = Fuel
+| item3Q = 10
+| mastery = Green
+| masteryQ = 4
+| tech = Soldier's food
+| tree = Cooking
+}}
+
+== Navigation ==
+{{Cooking navbox}}

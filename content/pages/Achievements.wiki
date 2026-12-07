@@ -1,0 +1,82 @@
+== List of achievements ==
+There are currently 38 achievements, 5 of which are hidden. <table-progress-tracking table-id="1" unique-column-index="2">
+{| class="wikitable sortable"
+! Icon !! Achievement !! Description
+|-
+| [[File:A New Beginning.jpg|64px]] || A New Beginning || The journey has begun. The world is waiting.
+|-
+| [[File:Two Faces.jpg|64px]] || Two faces || You met Januarius and Jully. However, it seems like they're the same person.
+|-
+| [[File:A Man of Many Talents.jpg|64px]] || A Man of Many Talents || Jack has found his way to the town.
+|-
+| [[File:Words of Faith.jpg|64px]] || Words of Faith || You delivered your first sermon.
+|-
+| [[File:First Blood.jpg|64px]] || First Blood || You won your first battle.
+|-
+| [[File:The Man Behind the Curtain.jpg|64px]] || The Man Behind the Curtain || Gunter has entered the story.
+|-
+| [[File:Master Cook.jpg|64px]] || Master Cook || You've cooked 100 dishes! You won't be starving.
+|-
+| [[File:Master Farmer.jpg|64px]] || Master Farmer || You've harvested 100 crops. Enough for the whole Town!
+|-
+| [[File:Friends in Low Places.jpg|64px]] || Friends in Low Places || You met the bandits.
+|-
+| [[File:A Little Magic.jpg|64px]] || A Little Magic || The fairy has answered the call.
+|-
+| [[File:Open for Business.jpg|64px]] || Open for Business || You completed your first town order.
+|-
+| [[File:Iron Age.jpg|64px]] || Iron Age || You've smelted 100 iron ingots. Why so much?
+|-
+| [[File:Bronze Age.jpg|64px]] || Bronze Age || You've smelted 100 bronze ingots.
+|-
+| [[File:A Night to Remember.jpg|64px]] || A Night to Remember || You attended Linda's concert.
+|-
+| [[File:Back to Life.jpg|64px]] || Back to Life || The town has taken its first steps toward recovery.
+|-
+| [[File:Forbidden Knowledge.jpg|64px]] || Forbidden Knowledge || You found the Necronomicon. Some books should stay buried.
+|-
+| [[File:Novice Alchemist.jpg|64px]] || Novice Alchemist || You've brewed 25 potions. The eyebrows will grow back.
+|-
+| [[File:A New Dawn.jpg|64px]] || A New Dawn || The South part of Town has been cleared of zombies.
+|-
+| [[File:Stroke of Genius.jpg|64px]] || Stroke of Genius || You've had 150 Inspirations. Your mind is sparkling.
+|-
+| [[File:The People Have Spoken.jpg|64px]] || The People Have Spoken || The elections are over. The future has been decided.
+|-
+| [[File:Supplier.jpg|64px]] || Supplier || You've created 50 supplies. The town is depending on you.
+|-
+| [[File:Patron of merchants.jpg|64px]] || Patron of Merchants || You built all the market stalls in the Town.
+|-
+| [[File:Warmaker.jpg|64px]] || Warmaker || You've crafted 50 battle items. What a time to live!
+|-
+| [[File:Fish Magnet.jpg|64px]] || Fish Magnet || You caught 50 fish, so now they've put a bounty on your head.
+|-
+| [[File:Home Sweet Tomb.jpg|64px]] || Home Sweet Tomb || The quality of your cemetery has reached 200. Rest in style.
+|-
+| [[File:Alcohol Baron.jpg|64px]] || Alcohol Baron || You have produced 100 bottles of alcohol... Handle with care.
+|-
+| [[File:Tree Bane.jpg|64px]] || Tree Bane || You've felled 100 trees! The whole forest fears you now.
+|-
+| [[File:Urban Planner.jpg|64px]] || Urban Planner || You've restored all the houses in the Town. It's never looked so good!
+|-
+| [[File:The End of the Journey.jpg|64px]] || The End of the Journey || You completed the game.
+|-
+| [[File:Necromancer.jpg|64px]] || Necromancer || You've resurrected 50 zombies. A whole army!
+|-
+| [[File:Merchants' Best Friend.jpg|64px]] || Merchants' Best Friend || You've completed 25 merchant orders.
+|-
+| [[File:True Graveyard Keeper.jpg|64px]] || True Graveyard Keeper || You've buried 50 corpses! Now you are The True Graveyard Keeper!
+|-
+| [[File:Shepherd of Souls.jpg|64px]] || Shepherd of Souls || You've preached 50 sermons! A true shepherd of wayward souls.
+|-
+| [[File:An Unlikely Pair.jpg|64px]] || An Unlikely Pair || Hidden achievement.
+|-
+| [[File:Two Broken Souls.jpg|64px]] || Two Broken Souls || Hidden achievement.
+|-
+| [[File:A Dangerous Romance.jpg|64px]] || A Dangerous Romance || Hidden achievement.
+|-
+| [[File:The Ancient One.jpg|64px]] || The Ancient One || Hidden achievement.
+|-
+| [[File:The Other Keeper.jpg|64px]] || The Other Keeper || Hidden achievement.
+|}
+</table-progress-tracking>

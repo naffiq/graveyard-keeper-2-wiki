@@ -37,10 +37,12 @@ Restore The Town, manage the graveyard, automate production, lead your undead ar
 <!--As a wiki admin, don't forget to participate on Discussions and moderate what's happening there. You can also assign specific Moderators to help you there.-->
 ==Other links==
 *[https://discord.com/invite/lazybeargames Lazy Bear Games Discord]
+*[https://gk2layout.com/ GK2 Layout Planner] — Free interactive 6-zone browser layout planner (Underground Factory conveyor floor, Church quality 35–237, Graveyard, Workyard, Morgue, and Garden) with bill of materials and 23 blueprints.
+* [https://graveyardkeeper2.th.gl/ Graveyard Keeper 2 Interactive Maps (TH.GL)] — Overworld and interior location maps.
+* [https://recreationalsuffering.com/graveyard-keeper-2/ Recreational Suffering GK2 Tools] — Build material calculator, alchemy calculator, and study/body tables.
 <!-- These suggested pages are always useful. If you want to improve the Main Page with different content, don't forget to keep references for new people to help them participate on your community. -->
 <mainpage-endcolumn />
 [[Category:{{SITENAME}}]]
 __NOTOC__
 __noeditsection__
-<!--The column tag you see while using the source editor is needed to close the right column. You also have to include the Main Page into a general wiki category, like the Sitename. __Notoc__ and __Noeditsection__ are used to hide the Table of Contents and the Edit pencil button in the section titles, as the Main Page has a different design from the normal content pages.-->
-[[pt-br:]]
+<!--The column tag you see while using the source editor is needed to close the right column. You also have to include the Main Page into a general wiki category, like the Sitename. __Notoc__ and __Noeditsection__ are used to hide the Table of Contents and the Edit pencil button in the section titles, as the Main Page has a different design from the normal content pages.-->[[pt-br:]]
